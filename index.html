@@ -1,0 +1,2011 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Packaging frutihortícola biodegradable a base de cascarilla de soja para exportación argentina al mercado europeo." />
+  <title>Biomold · Packaging Biodegradable para Exportación</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* ─── RESET & ROOT ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green:       #2C5F2D;
+      --green-mid:   #3a7a3b;
+      --green-dark:  #1a3d1b;
+      --green-muted: #4a7c4b;
+      --gold:        #F5C518;
+      --gold-dark:   #c9a010;
+      --gold-light:  #fdd96a;
+      --white:       #ffffff;
+      --cream:       #f8f5ef;
+      --gray-50:     #f9fafb;
+      --gray-100:    #f3f4f6;
+      --gray-300:    #d1d5db;
+      --gray-500:    #6b7280;
+      --gray-700:    #374151;
+      --gray-900:    #111827;
+      --font-body:   'Inter', sans-serif;
+      --font-title:  'Plus Jakarta Sans', sans-serif;
+      --radius:      16px;
+      --shadow:      0 4px 24px rgba(0,0,0,0.08);
+      --shadow-lg:   0 12px 48px rgba(0,0,0,0.14);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--gray-900);
+      background: var(--white);
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: .9rem 5%;
+      background: rgba(26, 61, 27, 0.96);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(245,197,24,0.15);
+      transition: background .3s;
+    }
+
+    .nav-logo {
+      font-family: var(--font-title);
+      font-size: 1.1rem;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: -.02em;
+    }
+
+    .nav-logo span { color: var(--gold); }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: .85rem;
+      font-weight: 500;
+      color: rgba(255,255,255,.7);
+      text-decoration: none;
+      transition: color .2s;
+    }
+
+    .nav-links a:hover { color: var(--gold); }
+
+    .nav-cta-btn {
+      background: var(--gold);
+      color: var(--green-dark) !important;
+      padding: .45rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 700 !important;
+      transition: background .2s !important;
+    }
+
+    .nav-cta-btn:hover { background: var(--gold-light) !important; }
+
+    .nav-mobile-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    .nav-mobile-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--white);
+      border-radius: 2px;
+      transition: .3s;
+    }
+
+    /* ─── HERO ─── */
+    #hero {
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse 70% 60% at 80% 30%, rgba(245,197,24,.08) 0%, transparent 60%),
+        radial-gradient(ellipse 50% 50% at 20% 80%, rgba(58,122,59,.25) 0%, transparent 60%),
+        linear-gradient(160deg, var(--green-dark) 0%, #243d24 40%, #1e3a1f 100%);
+      display: flex;
+      align-items: center;
+      padding: 8rem 5% 5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-noise {
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.04'/%3E%3C/svg%3E");
+      opacity: .4;
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      max-width: 760px;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      background: rgba(245,197,24,.12);
+      border: 1px solid rgba(245,197,24,.3);
+      color: var(--gold);
+      font-size: .78rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: .38rem 1rem;
+      border-radius: 100px;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-tag::before {
+      content: '';
+      width: 6px; height: 6px;
+      background: var(--gold);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%       { opacity: .4; transform: scale(.8); }
+    }
+
+    #hero h1 {
+      font-family: var(--font-title);
+      font-size: clamp(2.2rem, 6vw, 4.2rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.05;
+      letter-spacing: -.03em;
+      margin-bottom: 1.25rem;
+    }
+
+    #hero h1 .highlight {
+      color: var(--gold);
+      display: block;
+    }
+
+    #hero .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: rgba(255,255,255,.65);
+      max-width: 560px;
+      line-height: 1.6;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      background: var(--gold);
+      color: var(--green-dark);
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 1rem 2.2rem;
+      border-radius: 12px;
+      text-decoration: none;
+      box-shadow: 0 0 0 0 rgba(245,197,24,.5);
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .hero-cta:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 32px rgba(245,197,24,.45);
+    }
+
+    .hero-cta svg { width: 18px; height: 18px; }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: .5rem;
+      color: rgba(255,255,255,.35);
+      font-size: .75rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .scroll-line {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, rgba(255,255,255,.3), transparent);
+      animation: scrollDown 2s infinite;
+    }
+
+    @keyframes scrollDown {
+      0%   { transform: scaleY(0); transform-origin: top; }
+      50%  { transform: scaleY(1); transform-origin: top; }
+      51%  { transform: scaleY(1); transform-origin: bottom; }
+      100% { transform: scaleY(0); transform-origin: bottom; }
+    }
+
+    /* ─── SECTIONS ─── */
+    section { padding: 6rem 5%; }
+
+    .section-tag {
+      display: inline-block;
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      color: var(--green);
+      margin-bottom: .75rem;
+    }
+
+    .section-tag.light { color: var(--gold); }
+
+    h2.section-title {
+      font-family: var(--font-title);
+      font-size: clamp(1.7rem, 4vw, 2.8rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -.02em;
+      margin-bottom: 1rem;
+    }
+
+    .section-lead {
+      font-size: 1.05rem;
+      color: var(--gray-500);
+      max-width: 560px;
+      line-height: 1.7;
+    }
+
+    /* ─── PROBLEMA ─── */
+    #problema {
+      background: var(--green-dark);
+    }
+
+    #problema .section-title { color: var(--white); }
+    #problema .section-lead  { color: rgba(255,255,255,.55); }
+
+    .problem-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .prob-card {
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--radius);
+      padding: 2.25rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      transition: background .25s, transform .25s;
+    }
+
+    .prob-card:hover {
+      background: rgba(255,255,255,.08);
+      transform: translateY(-4px);
+    }
+
+    .prob-icon {
+      font-size: 2.4rem;
+      line-height: 1;
+    }
+
+    .prob-num {
+      font-family: var(--font-title);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .prob-label {
+      font-size: .95rem;
+      color: rgba(255,255,255,.7);
+      line-height: 1.5;
+    }
+
+    .prob-label strong {
+      display: block;
+      color: var(--white);
+      font-weight: 600;
+      margin-bottom: .25rem;
+    }
+
+    /* ─── SOLUCIÓN ─── */
+    #solucion { background: var(--cream); }
+
+    .sol-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      margin-top: 3rem;
+    }
+
+    .sol-visual {
+      position: relative;
+    }
+
+    .sol-tray {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow-lg);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .sol-tray::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(44,95,45,.04), rgba(245,197,24,.06));
+    }
+
+    .tray-emoji {
+      font-size: 5rem;
+      display: block;
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+
+    .composition {
+      display: flex;
+      flex-direction: column;
+      gap: .75rem;
+      position: relative;
+    }
+
+    .comp-row {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+    }
+
+    .comp-bar-wrap {
+      flex: 1;
+      height: 12px;
+      background: var(--gray-100);
+      border-radius: 100px;
+      overflow: hidden;
+    }
+
+    .comp-bar {
+      height: 100%;
+      border-radius: 100px;
+      transition: width 1.2s cubic-bezier(.4,0,.2,1);
+      width: 0;
+    }
+
+    .comp-bar.b1 { background: var(--green); }
+    .comp-bar.b2 { background: var(--gold); }
+    .comp-bar.b3 { background: #a0c4ff; }
+
+    .comp-pct {
+      font-weight: 800;
+      font-size: .95rem;
+      min-width: 44px;
+      text-align: right;
+      color: var(--gray-700);
+    }
+
+    .comp-name {
+      font-size: .82rem;
+      color: var(--gray-500);
+      min-width: 130px;
+      text-align: left;
+    }
+
+    .sol-badges {
+      display: flex;
+      gap: .75rem;
+      justify-content: center;
+      margin-top: 1.5rem;
+      flex-wrap: wrap;
+      position: relative;
+    }
+
+    .sol-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      background: var(--green);
+      color: var(--white);
+      font-size: .78rem;
+      font-weight: 600;
+      padding: .4rem .9rem;
+      border-radius: 100px;
+    }
+
+    .sol-text { display: flex; flex-direction: column; gap: 1.5rem; }
+
+    .sol-feature {
+      display: flex;
+      gap: 1.1rem;
+      align-items: flex-start;
+    }
+
+    .sol-feature-icon {
+      width: 48px; height: 48px;
+      flex-shrink: 0;
+      background: var(--green);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+    }
+
+    .sol-feature h3 {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: .25rem;
+    }
+
+    .sol-feature p {
+      font-size: .9rem;
+      color: var(--gray-500);
+      line-height: 1.55;
+    }
+
+    /* ─── PROCESO ─── */
+    #proceso { background: var(--white); }
+
+    .process-timeline {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      margin-top: 3.5rem;
+      position: relative;
+    }
+
+    .process-timeline::before {
+      content: '';
+      position: absolute;
+      top: 40px;
+      left: calc(12.5% + 20px);
+      right: calc(12.5% + 20px);
+      height: 3px;
+      background: linear-gradient(90deg, var(--green), var(--gold));
+      z-index: 0;
+    }
+
+    .proc-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 0 1rem 2rem;
+      position: relative;
+    }
+
+    .proc-circle {
+      width: 80px; height: 80px;
+      background: var(--white);
+      border: 3px solid var(--green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      margin-bottom: 1.25rem;
+      position: relative;
+      z-index: 1;
+      box-shadow: 0 0 0 6px var(--white);
+      transition: transform .25s, border-color .25s;
+    }
+
+    .proc-step:hover .proc-circle {
+      transform: scale(1.08);
+      border-color: var(--gold);
+    }
+
+    .proc-num {
+      position: absolute;
+      top: -4px; right: -4px;
+      width: 22px; height: 22px;
+      background: var(--gold);
+      color: var(--green-dark);
+      font-size: .7rem;
+      font-weight: 800;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .proc-step h3 {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: .4rem;
+      color: var(--green-dark);
+    }
+
+    .proc-step p {
+      font-size: .85rem;
+      color: var(--gray-500);
+      line-height: 1.5;
+    }
+
+    /* ─── VENTAJA COMPETITIVA ─── */
+    #ventaja { background: var(--cream); }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 2.5rem;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--white);
+      font-size: .93rem;
+    }
+
+    thead th {
+      padding: 1.1rem 1.5rem;
+      font-weight: 700;
+      text-align: left;
+      border-bottom: 2px solid var(--gray-100);
+      white-space: nowrap;
+    }
+
+    thead th:first-child { color: var(--gray-500); font-weight: 500; }
+
+    thead th.col-our {
+      background: var(--green);
+      color: var(--white);
+      border-radius: 12px 12px 0 0;
+    }
+
+    tbody tr { border-bottom: 1px solid var(--gray-100); }
+    tbody tr:last-child { border-bottom: none; }
+
+    tbody td {
+      padding: 1rem 1.5rem;
+      vertical-align: middle;
+      color: var(--gray-700);
+    }
+
+    tbody td:first-child {
+      font-weight: 600;
+      color: var(--gray-900);
+    }
+
+    .td-our {
+      background: rgba(44,95,45,.04);
+      font-weight: 600;
+      color: var(--green) !important;
+    }
+
+    .badge-yes {
+      display: inline-flex;
+      align-items: center;
+      gap: .3rem;
+      background: rgba(44,95,45,.1);
+      color: var(--green);
+      font-size: .8rem;
+      font-weight: 700;
+      padding: .3rem .75rem;
+      border-radius: 100px;
+    }
+
+    .badge-no {
+      display: inline-flex;
+      align-items: center;
+      gap: .3rem;
+      background: rgba(239,68,68,.08);
+      color: #dc2626;
+      font-size: .8rem;
+      font-weight: 700;
+      padding: .3rem .75rem;
+      border-radius: 100px;
+    }
+
+    .badge-med {
+      display: inline-flex;
+      align-items: center;
+      gap: .3rem;
+      background: rgba(245,197,24,.15);
+      color: #92700a;
+      font-size: .8rem;
+      font-weight: 700;
+      padding: .3rem .75rem;
+      border-radius: 100px;
+    }
+
+    /* ─── OPORTUNIDAD ─── */
+    #oportunidad {
+      background: var(--green-dark);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #oportunidad::before {
+      content: '';
+      position: absolute;
+      top: -200px; right: -200px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(245,197,24,.12) 0%, transparent 65%);
+      border-radius: 50%;
+    }
+
+    .opp-inner { position: relative; z-index: 1; }
+
+    .opp-headline {
+      font-family: var(--font-title);
+      font-size: clamp(1.8rem, 4vw, 3rem);
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.1;
+      letter-spacing: -.02em;
+      margin-bottom: 1rem;
+    }
+
+    .opp-headline em {
+      font-style: normal;
+      color: var(--gold);
+    }
+
+    .opp-lead {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,.6);
+      max-width: 600px;
+      margin-bottom: 3rem;
+      line-height: 1.7;
+    }
+
+    .opp-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .opp-card {
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: var(--radius);
+      padding: 2rem 1.5rem;
+    }
+
+    .opp-card-icon { font-size: 2rem; margin-bottom: .75rem; }
+
+    .opp-stat {
+      font-family: var(--font-title);
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: .4rem;
+    }
+
+    .opp-card p {
+      font-size: .88rem;
+      color: rgba(255,255,255,.6);
+      line-height: 1.5;
+    }
+
+    .opp-card p strong { color: var(--white); }
+
+    .reg-box {
+      background: rgba(245,197,24,.1);
+      border: 1px solid rgba(245,197,24,.25);
+      border-radius: var(--radius);
+      padding: 1.5rem 2rem;
+      margin-top: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .reg-icon { font-size: 2rem; flex-shrink: 0; }
+
+    .reg-box p {
+      color: rgba(255,255,255,.8);
+      font-size: .95rem;
+      line-height: 1.5;
+    }
+
+    .reg-box p strong { color: var(--gold); }
+
+    /* ─── HOJA DE RUTA ─── */
+    #hoja-de-ruta { background: var(--white); }
+
+    .roadmap {
+      margin-top: 3.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      position: relative;
+      max-width: 680px;
+    }
+
+    .roadmap::before {
+      content: '';
+      position: absolute;
+      top: 32px;
+      left: 31px;
+      bottom: 32px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--green), var(--gold));
+    }
+
+    .road-step {
+      display: flex;
+      gap: 1.75rem;
+      padding: 0 0 3rem 0;
+      position: relative;
+    }
+
+    .road-step:last-child { padding-bottom: 0; }
+
+    .road-dot {
+      width: 64px; height: 64px;
+      flex-shrink: 0;
+      background: var(--green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      position: relative;
+      z-index: 1;
+      border: 4px solid var(--white);
+      box-shadow: 0 0 0 2px var(--green);
+      transition: transform .25s;
+    }
+
+    .road-step:hover .road-dot { transform: scale(1.08); }
+
+    .road-step:last-child .road-dot {
+      background: var(--gold);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+
+    .road-body { padding-top: .75rem; }
+
+    .road-phase {
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      color: var(--green);
+      margin-bottom: .4rem;
+    }
+
+    .road-step:last-child .road-phase { color: var(--gold-dark); }
+
+    .road-body h3 {
+      font-family: var(--font-title);
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--gray-900);
+      margin-bottom: .5rem;
+    }
+
+    .road-body p {
+      font-size: .93rem;
+      color: var(--gray-500);
+      line-height: 1.6;
+    }
+
+    .road-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      margin-top: .75rem;
+    }
+
+    .road-tag {
+      font-size: .75rem;
+      font-weight: 600;
+      padding: .3rem .8rem;
+      border-radius: 100px;
+      background: var(--gray-100);
+      color: var(--gray-700);
+    }
+
+    /* ─── CONTACTO ─── */
+    #contacto {
+      background: linear-gradient(160deg, var(--green-dark) 0%, #1e3a1f 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #contacto::before {
+      content: '';
+      position: absolute;
+      bottom: -150px; left: -150px;
+      width: 450px; height: 450px;
+      background: radial-gradient(circle, rgba(245,197,24,.1) 0%, transparent 65%);
+      border-radius: 50%;
+    }
+
+    .contact-inner {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 5rem;
+      align-items: start;
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-left .section-title { color: var(--white); }
+    .contact-left .section-lead  { color: rgba(255,255,255,.55); }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .contact-info-item {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      color: rgba(255,255,255,.65);
+      font-size: .9rem;
+    }
+
+    .contact-info-item span { font-size: 1.2rem; }
+
+    .form-card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .form-card h3 {
+      font-weight: 700;
+      font-size: 1.1rem;
+      margin-bottom: 1.75rem;
+      color: var(--gray-900);
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: .4rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .form-group label {
+      font-size: .82rem;
+      font-weight: 600;
+      color: var(--gray-700);
+      letter-spacing: .02em;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: .85rem 1rem;
+      border: 1.5px solid var(--gray-300);
+      border-radius: 10px;
+      font-family: var(--font-body);
+      font-size: .95rem;
+      color: var(--gray-900);
+      outline: none;
+      transition: border-color .2s, box-shadow .2s;
+      background: var(--gray-50);
+      resize: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px rgba(44,95,45,.1);
+      background: var(--white);
+    }
+
+    .form-group textarea { min-height: 110px; }
+
+    .form-submit {
+      width: 100%;
+      padding: 1rem;
+      background: var(--green);
+      color: var(--white);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background .2s, transform .2s;
+      margin-top: .5rem;
+    }
+
+    .form-submit:hover {
+      background: var(--green-mid);
+      transform: translateY(-2px);
+    }
+
+    .form-submit:active { transform: translateY(0); }
+
+    .form-ok {
+      display: none;
+      text-align: center;
+      padding: 2rem;
+      color: var(--green);
+    }
+
+    .form-ok .ok-icon { font-size: 3rem; margin-bottom: .75rem; }
+    .form-ok h4 { font-size: 1.15rem; font-weight: 700; margin-bottom: .4rem; }
+    .form-ok p { font-size: .9rem; color: var(--gray-500); }
+
+    .form-ok.animate {
+      animation: formOkIn .45s cubic-bezier(.22,.68,0,1.2) forwards;
+    }
+
+    @keyframes formOkIn {
+      from { opacity: 0; transform: scale(.92) translateY(12px); }
+      to   { opacity: 1; transform: scale(1)   translateY(0); }
+    }
+
+    .form-group input.input-error,
+    .form-group textarea.input-error {
+      border-color: #dc2626;
+      background: #fff5f5;
+      box-shadow: 0 0 0 3px rgba(220,38,38,.08);
+    }
+
+    .field-error {
+      font-size: .76rem;
+      color: #dc2626;
+      font-weight: 500;
+      margin-top: .3rem;
+      display: none;
+    }
+
+    .field-error.show {
+      display: block;
+      animation: errIn .18s ease;
+    }
+
+    @keyframes errIn {
+      from { opacity: 0; transform: translateY(-3px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .form-submit:disabled {
+      opacity: .65;
+      cursor: not-allowed;
+      transform: none !important;
+    }
+
+    .form-net-error {
+      display: none;
+      background: rgba(220,38,38,.07);
+      border: 1px solid rgba(220,38,38,.2);
+      border-radius: 10px;
+      padding: .7rem 1rem;
+      font-size: .84rem;
+      color: #dc2626;
+      text-align: center;
+      margin-top: .75rem;
+      font-weight: 500;
+    }
+
+    .form-net-error.show { display: block; }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--green-dark);
+      border-top: 1px solid rgba(255,255,255,.08);
+      padding: 2rem 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-brand {
+      font-family: var(--font-title);
+      font-size: .95rem;
+      color: var(--white);
+    }
+
+    .footer-brand span { color: var(--gold); }
+
+    footer p {
+      font-size: .82rem;
+      color: rgba(255,255,255,.35);
+    }
+
+    .footer-nav {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .footer-nav a {
+      font-size: .82rem;
+      color: rgba(255,255,255,.35);
+      text-decoration: none;
+      transition: color .2s;
+    }
+
+    .footer-nav a:hover { color: var(--gold); }
+
+    /* ─── FADE-IN ANIMATION ─── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .65s ease, transform .65s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: .1s; }
+    .reveal-delay-2 { transition-delay: .2s; }
+    .reveal-delay-3 { transition-delay: .3s; }
+
+    /* ─── CALCULADORA ─── */
+    #calculadora { background: var(--cream); }
+
+    .calc-container {
+      max-width: 860px;
+      margin: 3rem auto 0;
+    }
+
+    .calc-slider-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2.5rem 2.5rem 2rem;
+      box-shadow: var(--shadow);
+      margin-bottom: 2rem;
+    }
+
+    .calc-slider-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+      gap: .5rem;
+    }
+
+    .calc-slider-header label {
+      font-size: .95rem;
+      font-weight: 700;
+      color: var(--gray-700);
+    }
+
+    .calc-live-val {
+      display: flex;
+      align-items: baseline;
+      gap: .35rem;
+    }
+
+    .calc-live-num {
+      font-family: var(--font-title);
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--green);
+      line-height: 1;
+      min-width: 5ch;
+      text-align: right;
+    }
+
+    .calc-live-unit {
+      font-size: .82rem;
+      color: var(--gray-500);
+      font-weight: 500;
+    }
+
+    .calc-range {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: 100px;
+      background: var(--gray-100);
+      outline: none;
+      cursor: pointer;
+      margin: 0 0 1rem;
+      transition: box-shadow .2s;
+    }
+
+    .calc-range:focus {
+      box-shadow: 0 0 0 3px rgba(44,95,45,.12);
+    }
+
+    .calc-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: 3px solid var(--white);
+      box-shadow: 0 2px 8px rgba(0,0,0,.2);
+      cursor: pointer;
+      transition: transform .15s, box-shadow .15s;
+    }
+
+    .calc-range::-webkit-slider-thumb:hover {
+      transform: scale(1.15);
+      box-shadow: 0 4px 16px rgba(245,197,24,.55);
+    }
+
+    .calc-range::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: 3px solid var(--white);
+      box-shadow: 0 2px 8px rgba(0,0,0,.2);
+      cursor: pointer;
+    }
+
+    .calc-range-ticks {
+      display: flex;
+      justify-content: space-between;
+      font-size: .72rem;
+      color: var(--gray-400, #9ca3af);
+      padding: 0 2px;
+    }
+
+    .calc-results {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .calc-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2rem 1.25rem 1.75rem;
+      box-shadow: var(--shadow);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      transition: transform .22s, box-shadow .22s;
+    }
+
+    .calc-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      border-radius: var(--radius) var(--radius) 0 0;
+      background: linear-gradient(90deg, var(--green), var(--green-mid));
+    }
+
+    .calc-card:nth-child(2)::before {
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold));
+    }
+
+    .calc-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .calc-card-icon {
+      font-size: 2.2rem;
+      display: block;
+      margin-bottom: .9rem;
+      line-height: 1;
+    }
+
+    .calc-metric {
+      font-family: var(--font-title);
+      font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+      font-weight: 800;
+      color: var(--green);
+      line-height: 1;
+      margin-bottom: .45rem;
+      min-height: 2.6rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .calc-card:nth-child(2) .calc-metric { color: var(--gold-dark); }
+
+    .calc-metric-label {
+      font-weight: 700;
+      font-size: .88rem;
+      color: var(--gray-900);
+      margin-bottom: .25rem;
+    }
+
+    .calc-metric-desc {
+      font-size: .77rem;
+      color: var(--gray-500);
+      line-height: 1.45;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1024px) {
+      .sol-grid     { grid-template-columns: 1fr; gap: 2.5rem; }
+      .contact-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .opp-grid     { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 4rem 5%; }
+
+      .nav-links { display: none; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        inset: 64px 0 0 0;
+        background: rgba(26,61,27,.98);
+        padding: 2rem 5%;
+        gap: 1.5rem;
+        z-index: 998;
+        align-items: flex-start;
+      }
+
+      .nav-mobile-toggle { display: flex; }
+
+      .problem-cards    { grid-template-columns: 1fr; }
+      .process-timeline { grid-template-columns: 1fr 1fr; }
+      .process-timeline::before { display: none; }
+      .opp-grid         { grid-template-columns: 1fr; }
+      .calc-results     { grid-template-columns: 1fr; }
+      .calc-slider-card { padding: 1.75rem 1.5rem 1.5rem; }
+
+      #hero { padding: 7rem 5% 4rem; }
+      #hero h1 { font-size: clamp(2rem, 8vw, 3rem); }
+
+      .roadmap::before { left: 28px; }
+      .road-dot { width: 56px; height: 56px; }
+
+      footer { flex-direction: column; text-align: center; }
+      .footer-nav { justify-content: center; }
+    }
+
+    @media (max-width: 480px) {
+      .process-timeline { grid-template-columns: 1fr; }
+      .hero-cta { width: 100%; justify-content: center; }
+      .form-card { padding: 1.75rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">Bio<span>mold</span></a>
+  <button class="nav-mobile-toggle" id="mobileToggle" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#problema">Problema</a></li>
+    <li><a href="#solucion">Solución</a></li>
+    <li><a href="#ventaja">Ventaja</a></li>
+    <li><a href="#oportunidad">Oportunidad</a></li>
+    <li><a href="#hoja-de-ruta">Hoja de Ruta</a></li>
+    <li><a href="#calculadora">Calculadora</a></li>
+    <li><a href="#contacto" class="nav-cta-btn">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-noise"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Emprendimiento Universitario · Argentina → Europa</div>
+    <h1>
+      Biomold
+      <em class="highlight">Packaging que exporta futuro</em>
+    </h1>
+    <p class="hero-sub">
+      Packaging frutihortícola biodegradable a base de cascarilla de soja.<br>
+      Un material que nadie usaba. Un mercado que lo está esperando.
+    </p>
+    <a href="#problema" class="hero-cta">
+      Conocé el proyecto
+      <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 3a1 1 0 011 1v9.586l2.293-2.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 111.414-1.414L9 13.586V4a1 1 0 011-1z" clip-rule="evenodd"/></svg>
+    </a>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Scroll
+  </div>
+</section>
+
+<!-- ── PROBLEMA ── -->
+<section id="problema">
+  <span class="section-tag light">El problema</span>
+  <h2 class="section-title" style="color:var(--white)">Dos residuos. Un sistema roto.</h2>
+  <p class="section-lead">El agro genera millones de toneladas de cascarilla que se queman. El sector frutihortícola depende de un plástico que Europa está prohibiendo.</p>
+
+  <div class="problem-cards">
+    <div class="prob-card reveal">
+      <div class="prob-icon">🌾</div>
+      <div class="prob-num" data-target="2000000">0</div>
+      <div class="prob-label">
+        <strong>Toneladas de cascarilla de soja</strong>
+        generadas por año solo en la región del Gran Rosario, sin aprovechamiento industrial.
+      </div>
+    </div>
+    <div class="prob-card reveal reveal-delay-1">
+      <div class="prob-icon">📦</div>
+      <div class="prob-num">300–600M</div>
+      <div class="prob-label">
+        <strong>Bandejas de PS rígido</strong>
+        consumidas por año en el sector frutihortícola argentino para exportación.
+      </div>
+    </div>
+    <div class="prob-card reveal reveal-delay-2">
+      <div class="prob-icon">⏳</div>
+      <div class="prob-num">100–300</div>
+      <div class="prob-label">
+        <strong>Años de degradación del plástico PS</strong>
+        en suelos y océanos. Europa ya lo prohibió. Argentina aún lo exporta con él.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SOLUCIÓN ── -->
+<section id="solucion">
+  <span class="section-tag">La solución</span>
+  <h2 class="section-title">Una bandeja nueva, hecha de lo que sobra</h2>
+  <p class="section-lead">Convertimos la cascarilla de soja —un residuo abundante y de costo casi nulo— en packaging funcional, biodegradable y certificable para el mercado europeo.</p>
+
+  <div class="sol-grid">
+    <div class="sol-visual reveal">
+      <div class="sol-tray">
+        <span class="tray-emoji">🥑</span>
+        <p style="font-weight:700;font-size:1rem;margin-bottom:1.25rem;color:var(--gray-700)">Composición de la bandeja</p>
+        <div class="composition">
+          <div class="comp-row">
+            <span class="comp-name">Cascarilla de soja</span>
+            <div class="comp-bar-wrap"><div class="comp-bar b1" data-width="80"></div></div>
+            <span class="comp-pct">80%</span>
+          </div>
+          <div class="comp-row">
+            <span class="comp-name">Almidón de maíz</span>
+            <div class="comp-bar-wrap"><div class="comp-bar b2" data-width="15"></div></div>
+            <span class="comp-pct">15%</span>
+          </div>
+          <div class="comp-row">
+            <span class="comp-name">Agua</span>
+            <div class="comp-bar-wrap"><div class="comp-bar b3" data-width="5"></div></div>
+            <span class="comp-pct">5%</span>
+          </div>
+        </div>
+        <div class="sol-badges">
+          <span class="sol-badge">✅ 100% local</span>
+          <span class="sol-badge">♻️ Compostable</span>
+          <span class="sol-badge">🌍 Exportable</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sol-text">
+      <div class="sol-feature reveal">
+        <div class="sol-feature-icon">🌱</div>
+        <div>
+          <h3>Materia prima 100% local</h3>
+          <p>Toda la materia prima proviene de la agroindustria argentina. Sin importaciones. Sin dependencia de materiales escasos.</p>
+        </div>
+      </div>
+      <div class="sol-feature reveal reveal-delay-1">
+        <div class="sol-feature-icon">⏱️</div>
+        <div>
+          <h3>Biodegradación en 6 a 24 meses</h3>
+          <p>Versus los 100-300 años del PS rígido. Cumple los estándares EN 13432 para compostabilidad industrial exigidos por la UE.</p>
+        </div>
+      </div>
+      <div class="sol-feature reveal reveal-delay-2">
+        <div class="sol-feature-icon">💰</div>
+        <div>
+          <h3>Costo competitivo desde el origen</h3>
+          <p>La cascarilla de soja se consigue a precio de residuo. Eso permite competir en precio contra alternativas europeas como pulpa celulosa o PLA importado.</p>
+        </div>
+      </div>
+      <div class="sol-feature reveal">
+        <div class="sol-feature-icon">🚢</div>
+        <div>
+          <h3>Diseñada para la exportación</h3>
+          <p>Resistencia mecánica para transporte marítimo, compatibilidad con fruta y verdura fresca, y documentación para aduana europea.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PROCESO ── -->
+<section id="proceso">
+  <span class="section-tag">El proceso</span>
+  <h2 class="section-title">Del campo a la góndola europea</h2>
+  <p class="section-lead">Cuatro pasos para convertir un residuo agroindustrial en packaging de exportación.</p>
+
+  <div class="process-timeline">
+    <div class="proc-step reveal">
+      <div class="proc-circle">
+        🌾
+        <span class="proc-num">1</span>
+      </div>
+      <h3>Molienda</h3>
+      <p>La cascarilla se tritura y homogeniza hasta obtener un polvo fino con granulometría controlada.</p>
+    </div>
+    <div class="proc-step reveal reveal-delay-1">
+      <div class="proc-circle">
+        🧪
+        <span class="proc-num">2</span>
+      </div>
+      <h3>Mezcla</h3>
+      <p>Se combina con almidón de maíz y agua en proporciones exactas para obtener una pasta homogénea y estable.</p>
+    </div>
+    <div class="proc-step reveal reveal-delay-2">
+      <div class="proc-circle">
+        🔧
+        <span class="proc-num">3</span>
+      </div>
+      <h3>Termopresión</h3>
+      <p>La pasta se prensa en moldes a temperatura y presión controladas. El resultado: piezas rígidas y ligeras.</p>
+    </div>
+    <div class="proc-step reveal reveal-delay-3">
+      <div class="proc-circle">
+        ✅
+        <span class="proc-num">4</span>
+      </div>
+      <h3>Acabado</h3>
+      <p>Control de calidad, trazabilidad por lote y embalaje secundario listo para contenedor marítimo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── VENTAJA COMPETITIVA ── -->
+<section id="ventaja">
+  <span class="section-tag">Ventaja competitiva</span>
+  <h2 class="section-title">Comparado con la competencia, la elección es clara</h2>
+  <p class="section-lead">Nuestra bandeja combina lo mejor de ambos mundos: precio del plástico, virtudes del material natural.</p>
+
+  <div class="table-wrap reveal">
+    <table>
+      <thead>
+        <tr>
+          <th>Atributo</th>
+          <th class="col-our">🌿 Nuestra Bandeja</th>
+          <th>PS Rígido</th>
+          <th>Pulpa Celulosa</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Costo materia prima</td>
+          <td class="td-our">Muy bajo (residuo)</td>
+          <td>Bajo (petroquímico)</td>
+          <td>Alto (fibra importada)</td>
+        </tr>
+        <tr>
+          <td>Origen</td>
+          <td class="td-our">100% local — Argentina</td>
+          <td>Importado / petróleo</td>
+          <td>Mayormente importado</td>
+        </tr>
+        <tr>
+          <td>Biodegradación</td>
+          <td class="td-our"><span class="badge-yes">✓ 6–24 meses</span></td>
+          <td><span class="badge-no">✗ 100–300 años</span></td>
+          <td><span class="badge-yes">✓ 3–6 meses</span></td>
+        </tr>
+        <tr>
+          <td>Precio vs. alternativa</td>
+          <td class="td-our">20–30% más barato que pulpa</td>
+          <td>Más barato hoy</td>
+          <td>Más caro</td>
+        </tr>
+        <tr>
+          <td>Regulación UE 2030</td>
+          <td class="td-our"><span class="badge-yes">✓ Cumple</span></td>
+          <td><span class="badge-no">✗ Prohibido</span></td>
+          <td><span class="badge-yes">✓ Cumple</span></td>
+        </tr>
+        <tr>
+          <td>Huella de carbono</td>
+          <td class="td-our"><span class="badge-yes">✓ Negativa (captura CO₂)</span></td>
+          <td><span class="badge-no">✗ Alta</span></td>
+          <td><span class="badge-med">~ Media</span></td>
+        </tr>
+        <tr>
+          <td>Materia prima en Argentina</td>
+          <td class="td-our"><span class="badge-yes">✓ Abundante</span></td>
+          <td><span class="badge-med">~ Disponible</span></td>
+          <td><span class="badge-no">✗ Escasa</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ── OPORTUNIDAD ── -->
+<section id="oportunidad">
+  <div class="opp-inner">
+    <span class="section-tag light">La oportunidad</span>
+    <h2 class="opp-headline">La bomba de tiempo de la UE:<br><em>USD 2.000 millones en juego</em></h2>
+    <p class="opp-lead">
+      El Reglamento UE 2025/40 prohíbe los envases plásticos de un solo uso en formatos menores a 1,5 kg desde enero de 2030.
+      Cada exportador frutihortícola argentino deberá cambiar su packaging. O pierde el mercado.
+    </p>
+
+    <div class="opp-grid">
+      <div class="opp-card reveal">
+        <div class="opp-card-icon">🗓️</div>
+        <div class="opp-stat">Ene 2030</div>
+        <p><strong>Fecha límite.</strong> Todo packaging plástico en formatos &lt;1,5 kg queda fuera del mercado europeo.</p>
+      </div>
+      <div class="opp-card reveal reveal-delay-1">
+        <div class="opp-card-icon">💵</div>
+        <div class="opp-stat">USD 2.000M</div>
+        <p><strong>Estimación del volumen</strong> de packaging frutihortícola argentino que deberá reconvertirse antes del deadline.</p>
+      </div>
+      <div class="opp-card reveal reveal-delay-2">
+        <div class="opp-card-icon">⚡</div>
+        <div class="opp-stat">5 años</div>
+        <p><strong>Ventana de oportunidad</strong> para posicionarse como proveedor estratégico antes de que el mercado se sature.</p>
+      </div>
+    </div>
+
+    <div class="reg-box reveal">
+      <span class="reg-icon">📋</span>
+      <p>
+        <strong>Reglamento UE 2025/40 · Packaging and Packaging Waste Regulation (PPWR)</strong><br>
+        Publicado en enero de 2025. Obliga a que todo envase de productos perecederos en contacto directo con alimentos sea compostable o reutilizable.
+        El PS rígido no tiene excepciones. <strong>La transición ya comenzó.</strong>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOJA DE RUTA ── -->
+<section id="hoja-de-ruta">
+  <span class="section-tag">Hoja de ruta</span>
+  <h2 class="section-title">Tres pasos para ir del laboratorio al mercado</h2>
+  <p class="section-lead">Un camino claro, con hitos medibles y riesgos identificados en cada etapa.</p>
+
+  <div class="roadmap">
+    <div class="road-step reveal">
+      <div class="road-dot">🧪</div>
+      <div class="road-body">
+        <div class="road-phase">Etapa 1 · Lab & Formulación</div>
+        <h3>Resolver el Lab</h3>
+        <p>
+          Llegar a una formulación estable y reproducible que cumpla las pruebas de resistencia mecánica, humedad y biodegradación.
+          Objetivo: prototipo funcional certificable según EN 13432.
+        </p>
+        <div class="road-tags">
+          <span class="road-tag">Formulación</span>
+          <span class="road-tag">Prototipado</span>
+          <span class="road-tag">Tests de laboratorio</span>
+          <span class="road-tag">EN 13432</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="road-step reveal reveal-delay-1">
+      <div class="road-dot">💰</div>
+      <div class="road-body">
+        <div class="road-phase">Etapa 2 · Economía & Precio</div>
+        <h3>Validar el Punto de Precio</h3>
+        <p>
+          Con el prototipo en mano, mapear el costo real de producción a escala piloto y validar que el precio de venta compite
+          con las alternativas europeas. Identificar el margen que hace viable el negocio exportador.
+        </p>
+        <div class="road-tags">
+          <span class="road-tag">Costos de escala</span>
+          <span class="road-tag">Benchmarking UE</span>
+          <span class="road-tag">Modelo financiero</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="road-step reveal reveal-delay-2">
+      <div class="road-dot">🌍</div>
+      <div class="road-body">
+        <div class="road-phase">Etapa 3 · Mercado & Comercialización</div>
+        <h3>Anclar la Oferta de Mercado</h3>
+        <p>
+          Conseguir el primer cliente europeo —un distribuidor, retailer o exportador frutihortícola argentino—
+          que valide el producto en condiciones reales de uso. Ese contrato es el pasaporte exportador.
+        </p>
+        <div class="road-tags">
+          <span class="road-tag">Primer cliente piloto</span>
+          <span class="road-tag">Certificación exportación</span>
+          <span class="road-tag">Escalado productivo</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CALCULADORA DE IMPACTO ── -->
+<section id="calculadora">
+  <span class="section-tag">Calculadora de Impacto Ecológico</span>
+  <h2 class="section-title">¿Cuánto impacto genera tu operación?</h2>
+  <p class="section-lead">Mové el control y calculá en tiempo real el beneficio ambiental de adoptar packaging biodegradable.</p>
+
+  <div class="calc-container reveal">
+    <div class="calc-slider-card">
+      <div class="calc-slider-header">
+        <label for="calcSlider">Bandejas por mes</label>
+        <div class="calc-live-val">
+          <span class="calc-live-num" id="calcBandejas">50.000</span>
+          <span class="calc-live-unit">bandejas / mes</span>
+        </div>
+      </div>
+      <input
+        type="range"
+        id="calcSlider"
+        class="calc-range"
+        min="1000"
+        max="500000"
+        step="1000"
+        value="50000"
+        aria-label="Bandejas por mes"
+      />
+      <div class="calc-range-ticks">
+        <span>1.000</span>
+        <span>250.000</span>
+        <span>500.000</span>
+      </div>
+    </div>
+
+    <div class="calc-results">
+      <div class="calc-card">
+        <span class="calc-card-icon">♻️</span>
+        <div class="calc-metric" id="calcPlastico">0</div>
+        <div class="calc-metric-label">kg de plástico evitados</div>
+        <div class="calc-metric-desc">por año vs. bandejas de PS rígido</div>
+      </div>
+      <div class="calc-card">
+        <span class="calc-card-icon">⏳</span>
+        <div class="calc-metric" id="calcAnios">0</div>
+        <div class="calc-metric-label">años de degradación evitados</div>
+        <div class="calc-metric-desc">ese plástico no contaminará por siglos</div>
+      </div>
+      <div class="calc-card">
+        <span class="calc-card-icon">🌾</span>
+        <div class="calc-metric" id="calcCascarilla">0</div>
+        <div class="calc-metric-label">kg de cascarilla aprovechados</div>
+        <div class="calc-metric-desc">de residuo local por año</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACTO ── -->
+<section id="contacto">
+  <div class="contact-inner">
+    <div class="contact-left reveal">
+      <span class="section-tag light">Contacto</span>
+      <h2 class="section-title">¿Querés sumarte al proyecto?</h2>
+      <p class="section-lead">
+        Somos un equipo universitario buscando aliados: inversores, mentores, distribuidores europeos y exportadores que quieran ser los primeros en adoptar la transición.
+      </p>
+      <div class="contact-info">
+        <div class="contact-info-item">
+          <span>🎓</span>
+          Proyecto de emprendimiento universitario
+        </div>
+        <div class="contact-info-item">
+          <span>📍</span>
+          Región del Gran Rosario, Argentina
+        </div>
+        <div class="contact-info-item">
+          <span>🌿</span>
+          Sector: Agroindustria · Exportación · Packaging
+        </div>
+        <div class="contact-info-item">
+          <span>🇪🇺</span>
+          Mercado objetivo: Unión Europea
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal reveal-delay-1">
+      <div class="form-card">
+        <h3>Envianos un mensaje</h3>
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" autocomplete="name" />
+            <span class="field-error" id="errorNombre">Ingresá tu nombre completo.</span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="tu@email.com" autocomplete="email" />
+            <span class="field-error" id="errorEmail">Ingresá un email válido.</span>
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Contanos cómo podemos conectar..."></textarea>
+            <span class="field-error" id="errorMensaje">El mensaje debe tener al menos 10 caracteres.</span>
+          </div>
+          <button type="submit" class="form-submit" id="submitBtn">Enviar mensaje →</button>
+          <div class="form-net-error" id="formNetError">
+            Ocurrió un error al enviar. Por favor intentá de nuevo.
+          </div>
+        </form>
+        <div class="form-ok" id="formOk">
+          <div class="ok-icon">✅</div>
+          <h4>¡Mensaje recibido!</h4>
+          <p>Te respondemos a la brevedad. Gracias por tu interés en el proyecto.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-brand">Bio<span>mold</span></div>
+  <p>© 2025 · Biomold · Gran Rosario, Argentina</p>
+  <ul class="footer-nav">
+    <li><a href="#problema">Problema</a></li>
+    <li><a href="#solucion">Solución</a></li>
+    <li><a href="#oportunidad">Oportunidad</a></li>
+    <li><a href="#calculadora">Calculadora</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</footer>
+
+<script>
+  /* ── MOBILE NAV ── */
+  const toggle = document.getElementById('mobileToggle');
+  const navLinks = document.getElementById('navLinks');
+
+  toggle.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+
+  navLinks.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => navLinks.classList.remove('open'));
+  });
+
+  /* ── SCROLL REVEAL ── */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  /* ── COUNTER ANIMATION ── */
+  function animateCounter(el, target, duration = 2000) {
+    const start = performance.now();
+    const format = (n) => {
+      if (n >= 1000000) return (n / 1000000).toFixed(1).replace('.0','') + 'M';
+      if (n >= 1000) return n.toLocaleString('es-AR');
+      return n;
+    };
+    const step = (now) => {
+      const elapsed = now - start;
+      const progress = Math.min(elapsed / duration, 1);
+      const ease = 1 - Math.pow(1 - progress, 3);
+      el.textContent = format(Math.round(ease * target));
+      if (progress < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const target = +entry.target.dataset.target;
+        animateCounter(entry.target, target);
+        counterObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  document.querySelectorAll('[data-target]').forEach(el => counterObserver.observe(el));
+
+  /* ── COMPOSITION BARS ── */
+  const barObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.querySelectorAll('.comp-bar').forEach(bar => {
+          bar.style.width = bar.dataset.width + '%';
+        });
+        barObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  const solVisual = document.querySelector('.sol-visual');
+  if (solVisual) barObserver.observe(solVisual);
+
+  /* ── CALCULADORA DE IMPACTO ── */
+  (function () {
+    const TRAY_KG      = 0.020; // kg de plástico por bandeja PS rígida
+    const SOY_RATIO    = 0.80;  // fracción de cascarilla en la bandeja eco
+    const DEGRAD_YEARS = 200;   // años promedio de degradación del PS
+
+    const slider        = document.getElementById('calcSlider');
+    const elBandejas    = document.getElementById('calcBandejas');
+    const elPlastico    = document.getElementById('calcPlastico');
+    const elAnios       = document.getElementById('calcAnios');
+    const elCascarilla  = document.getElementById('calcCascarilla');
+
+    if (!slider) return;
+
+    function fmt(n) {
+      if (n >= 1000000) {
+        const v = n / 1000000;
+        return (v % 1 < 0.05 ? v.toFixed(0) : v.toFixed(1)).replace('.', ',') + 'M';
+      }
+      return Math.round(n).toLocaleString('es-AR');
+    }
+
+    function makeAnimator(el) {
+      let from = 0, to = 0, startMs = 0, rafId = null;
+      const dur = 350;
+      function tick(now) {
+        const t = Math.min((now - startMs) / dur, 1);
+        const e = 1 - Math.pow(1 - t, 3);
+        el.textContent = fmt(Math.round(from + (to - from) * e));
+        if (t < 1) { rafId = requestAnimationFrame(tick); }
+        else { rafId = null; }
+      }
+      return function (newTo) {
+        if (rafId) {
+          cancelAnimationFrame(rafId);
+          const t = Math.min((performance.now() - startMs) / dur, 1);
+          from = Math.round(from + (to - from) * (1 - Math.pow(1 - t, 3)));
+        } else { from = to; }
+        to = newTo;
+        startMs = performance.now();
+        rafId = requestAnimationFrame(tick);
+      };
+    }
+
+    const setPlastico    = makeAnimator(elPlastico);
+    const setAnios       = makeAnimator(elAnios);
+    const setCascarilla  = makeAnimator(elCascarilla);
+
+    function updateTrack() {
+      const pct = ((+slider.value - +slider.min) / (+slider.max - +slider.min)) * 100;
+      slider.style.background =
+        `linear-gradient(to right, #2C5F2D ${pct}%, #f3f4f6 ${pct}%)`;
+    }
+
+    function update() {
+      const n        = +slider.value;
+      const perYear  = n * 12;
+      const plastico = perYear * TRAY_KG;
+      elBandejas.textContent = n.toLocaleString('es-AR');
+      updateTrack();
+      setPlastico(plastico);
+      setAnios(plastico * DEGRAD_YEARS);
+      setCascarilla(plastico * SOY_RATIO);
+    }
+
+    slider.addEventListener('input', update);
+
+    updateTrack();
+
+    const io = new IntersectionObserver(function (entries) {
+      if (entries[0].isIntersecting) { update(); io.disconnect(); }
+    }, { threshold: 0.25 });
+    io.observe(document.getElementById('calculadora'));
+  })();
+
+  /* ── CONTACT FORM ── */
+  (function () {
+    const ENDPOINT = 'https://formspree.io/f/mpqkklyk';
+
+    const form      = document.getElementById('contactForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const formOk    = document.getElementById('formOk');
+    const netError  = document.getElementById('formNetError');
+
+    const fields = {
+      nombre:  {
+        el: document.getElementById('nombre'),
+        err: document.getElementById('errorNombre'),
+        validate: v => v.trim().length >= 2,
+      },
+      email: {
+        el: document.getElementById('email'),
+        err: document.getElementById('errorEmail'),
+        validate: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()),
+      },
+      mensaje: {
+        el: document.getElementById('mensaje'),
+        err: document.getElementById('errorMensaje'),
+        validate: v => v.trim().length >= 10,
+      },
+    };
+
+    function setError(key, show) {
+      const f = fields[key];
+      f.el.classList.toggle('input-error', show);
+      f.err.classList.toggle('show', show);
+    }
+
+    Object.keys(fields).forEach(key => {
+      const f = fields[key];
+      f.el.addEventListener('blur', () => {
+        if (f.el.value) setError(key, !f.validate(f.el.value));
+      });
+      f.el.addEventListener('input', () => {
+        if (f.el.classList.contains('input-error') && f.validate(f.el.value)) {
+          setError(key, false);
+        }
+      });
+    });
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      let valid = true;
+      Object.keys(fields).forEach(key => {
+        const ok = fields[key].validate(fields[key].el.value);
+        setError(key, !ok);
+        if (!ok) valid = false;
+      });
+      if (!valid) return;
+
+      netError.classList.remove('show');
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Enviando...';
+
+      try {
+        const res = await fetch(ENDPOINT, {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: new FormData(form),
+        });
+
+        if (res.ok) {
+          form.style.display = 'none';
+          formOk.style.display = 'block';
+          formOk.classList.add('animate');
+        } else {
+          throw new Error('server');
+        }
+      } catch {
+        netError.classList.add('show');
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Enviar mensaje →';
+      }
+    });
+  })();
+</script>
+</body>
+</html>
